@@ -1,9 +1,16 @@
+
 # PowerBI Project - Micro Project
 
 ## Overview
 This repository contains a Power BI project with business intelligence reports and analysis.
 
 ## Project Contents
+
+##Screenshots of the Dashboard Board.
+<img width="1227" height="710" alt="Screenshot 2026-06-12 123837" src="https://github.com/user-attachments/assets/f63a6e9f-3810-4fee-b1fd-ec8f4b9ca603" />
+<img width="1230" height="702" alt="Screenshot 2026-06-12 123900" src="https://github.com/user-attachments/assets/2547f042-b6ba-4ba6-b9b6-07847fdf0395" />
+<img width="1227" height="699" alt="Screenshot 2026-06-12 123914" src="https://github.com/user-attachments/assets/271bdd7b-b154-4917-8b21-fca0ef04fcbc" />
+<img width="1224" height="708" alt="Screenshot 2026-06-12 123822" src="https://github.com/user-attachments/assets/d3e859d9-1f5a-41e9-970c-4e5a0de27b10" />
 
 ### Files Included
 - **Micro Project.pbix** - Power BI Desktop file containing the main dashboard and report
